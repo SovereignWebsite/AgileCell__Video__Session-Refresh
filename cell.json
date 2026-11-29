@@ -7,12 +7,23 @@
   "description": "Case study: the film on how an agent hands over to a fresh session.",
   "lead": "c.productions@SovereignWebsite.dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
-  "status": "forming",
-  "started": "",
-  "ends": "",
+  "members": [
+    "c.productions (film lead)",
+    "scene-smith sub-agents",
+    "critics",
+    "synthetic viewers",
+    "c.maestro",
+    "conductor.c",
+    "accountant.c",
+    "instagram.c"
+  ],
+  "status": "case study (finished)",
+  "started": "2026-11-28",
+  "ends": "2026-11-28",
   "outputs": {
     "video": "GitHub Releases of this repository, one per approved version",
-    "working_media": "sgit vault (not git)"
+    "working_media": "sgit vault (not git)",
+    "film_record": "site/film/ (copied from Site__Agent__Studio site/productions/session-refresh/, 29 Nov 2026)",
+    "player": "https://studio.agents.sovereignweb.site/productions/session-refresh/"
   }
 }
